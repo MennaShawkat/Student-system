@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1584209020 source:d:\apps_files\c++\_oop_projects\student-system\main.cpp
+	<iostream>
+
+1747741490 source:d:\apps_files\c++\_oop_projects\student-system\src\baseentity.cpp
+	"BaseEntity.h"
+
+1747741468 d:\apps_files\c++\_oop_projects\student-system\include\baseentity.h
+	<iostream>
+	<string>
+
+1747741587 source:d:\apps_files\c++\_oop_projects\student-system\src\teacher.cpp
+	"Teacher.h"
+
+1747741576 d:\apps_files\c++\_oop_projects\student-system\include\teacher.h
+	<string>
+	"BaseEntity.h"
+
+1747741561 source:d:\apps_files\c++\_oop_projects\student-system\src\student.cpp
+	"student.h"
+
+1747742600 d:\apps_files\c++\_oop_projects\student-system\include\student.h
+	<iostream>
+	<string>
+	"Teacher.h"
+
+1747751222 source:d:\apps_files\c++\_oop_projects\student-system\models.cpp
+	<iostream>
+
